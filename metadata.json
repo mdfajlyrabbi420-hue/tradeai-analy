@@ -1,0 +1,6 @@
+{
+  "name": "TradeAI Analyzer",
+  "description": "An AI-powered trading chart analyzer that runs as a background service to scan TradingView charts, identifying pattern trends, support & resistance, and setup buy/sell signals with real-time AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
